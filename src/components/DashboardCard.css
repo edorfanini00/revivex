@@ -1,0 +1,68 @@
+.dashboard-card {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-title {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.card-body {
+    margin-top: 12px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card-value-container {
+    display: flex;
+    align-items: baseline;
+}
+
+.font-light {
+    font-weight: 300;
+}
+
+.ml-1 {
+    margin-left: 4px;
+}
+
+.mt-2 {
+    margin-top: 8px;
+}
+
+.mt-3 {
+    margin-top: 12px;
+}
+
+.mt-4 {
+    margin-top: 16px;
+}
+
+.mb-4 {
+    margin-bottom: 16px;
+}
+
+.mb-6 {
+    margin-bottom: 24px;
+}
+
+.card-trend-up {
+    color: var(--accent-red);
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+
+.card-trend-down {
+    color: var(--accent-green);
+    font-size: 0.75rem;
+    display: flex;
+    align-items: center;
+}

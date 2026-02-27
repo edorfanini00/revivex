@@ -1,0 +1,78 @@
+.bottom-nav-container {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    padding-bottom: 30px;
+    /* Safe area */
+    pointer-events: none;
+    /* Let clicks pass through container */
+}
+
+.glass-nav {
+    pointer-events: auto;
+    /* Re-enable clicks on the nav itself */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 400px;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-pill);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.nav-icon-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-tertiary);
+    text-decoration: none;
+    position: relative;
+    transition: all var(--transition-fast);
+    padding: 8px;
+}
+
+.nav-icon {
+    transition: all var(--transition-normal);
+}
+
+.home-btn-bg {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Active State */
+.nav-icon-wrapper.active {
+    color: var(--text-primary);
+}
+
+.nav-icon-wrapper.active .nav-icon:not(.home-btn-bg .nav-icon) {
+    transform: translateY(-2px);
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.4));
+}
+
+/* Activity Pulse Dot (Mocking the chart pulse on navigation) */
+.activity-pulse-dot {
+    position: absolute;
+    bottom: -4px;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--text-secondary);
+}
